@@ -1,53 +1,4 @@
-/* ----------- image-hole-section ----------- */
-
-(function () {
-  const fixedBg = document.querySelector(".fixed-bg");
-  const holeSection = document.querySelector(".image-hole-section");
-  if (fixedBg && holeSection && "IntersectionObserver" in window) {
-    fixedBg.style.backgroundImage = 'url("images/Image_1room.jpg")';
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            fixedBg.style.opacity = "1";
-          } else {
-            fixedBg.style.opacity = "0";
-          }
-        });
-      },
-      { threshold: 0 }
-    );
-
-    observer.observe(holeSection);
-  } else if (fixedBg) {
-    fixedBg.style.backgroundImage = 'url("images/Image_1room.jpg")';
-  }
-
-  const front = document.querySelector(".hero-bg--front");
-  const back = document.querySelector(".hero-bg--back");
-  const subtitle = document.querySelector(".hero-subtitle");
-  if (!front || !back || !subtitle) return;
-
-  const images = [
-    "images/Image_1room.jpg",
-    "images/images/hero-2.jpg",
-  ];
-  const subtitles = [
-    "( 1room 砂漠シェルターからの脱出 )",
-    "( 1room 箱舟ハイツからの脱出 )",
-  ];
-
-  if (!images.length) return;
-
-  let index = 0;
-  let isFrontActive = true;
-
-  function showNextImage() {
-    const active = isFrontActive ? front : back;
-    const next = isFrontActive ? back : front;
-
-    /* ----------- HERO-SECTION ----------- */
+ /* ----------- HERO-SECTION ----------- */
 
     subtitle.classList.add("is-hidden");
 
@@ -168,10 +119,6 @@ menuLinks.forEach((link) => {
 
 
 /* ----------- ゲーム一覧_アコーディオン ----------- */
-
-function toggleAccordion(button) {
-  const content = button.nextElementSibling;
-  const icon = button.querySelector('.icon');
 
   content.classList.toggle('open');
 
