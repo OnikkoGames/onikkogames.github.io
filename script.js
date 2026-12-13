@@ -1,74 +1,30 @@
- /* ----------- HERO-SECTION ----------- */
-
-    subtitle.classList.add("is-hidden");
-
-    setTimeout(() => {
-      next.style.backgroundImage = `url("${images[index]}")`;
-      if (subtitles[index]) {
-        subtitle.textContent = subtitles[index];
-      }
-
-      active.classList.remove("is-active");
-      next.classList.add("is-active");
-
-      subtitle.classList.remove("is-hidden");
-
-      index = (index + 1) % images.length;
-      isFrontActive = !isFrontActive;
-    }, 200);
-  }
-
-  front.style.backgroundImage = `url("${images[index]}")`;
-  if (subtitles[index]) {
-    subtitle.textContent = subtitles[index];
-  }
-  index = (index + 1) % images.length;
-
-  setInterval(showNextImage, 3000);
-})();
-
-
 /* ----------- HEADER ----------- */
-
 const header = document.querySelector(".site-header");
 const hero = document.querySelector(".hero");
 const hamburger = document.querySelector(".hamburger");
 const nav = document.querySelector(".nav");
 const icon = document.querySelector(".hamburger-icon");
-//const games = document.querySelector(".games");
 
 /* ----------- 下層ページは最初からscrolled ----------- */
-
 if (header && !hero) {
   header.classList.add("scrolled");
 }
 
 /* ----------- スクロールでヘッダー色変更 ----------- */
-
 window.addEventListener("scroll", () => {
   if (!hero || !header) return;
   header.classList.toggle("scrolled", window.scrollY > hero.offsetHeight);
 });
 
 /* ----------- ハンバーガーメニュー ----------- */
-
 if (hamburger && nav && icon && header) {
   hamburger.addEventListener("click", () => {
     nav.classList.toggle("open");
-    header.classList.toggle("menu-open"); // ← ここ重要
-
-    if (nav.classList.contains("open")) {
-      icon.textContent = "close";
-      document.body.style.overflow = "hidden";
-    } else {
-      icon.textContent = "menu";
-      document.body.style.overflow = "";
-    }
+    header.classList.toggle("menu-open");
   });
 }
 
 /* ----------- SP時の.games開閉 ----------- */
-
 const games = document.querySelector(".games");
 const toggleBtn = document.querySelector(".accordion-toggle");
 const toggleIcon = document.querySelector(".toggle-icon");
@@ -76,25 +32,18 @@ const toggleIcon = document.querySelector(".toggle-icon");
 if (games && toggleBtn && toggleIcon) {
   toggleBtn.addEventListener("click", function (e) {
     e.preventDefault();
-
     games.classList.toggle("open");
-
-    if (games.classList.contains("open")) {
-      toggleIcon.textContent = "remove"; // −
-    } else {
-      toggleIcon.textContent = "add"; // ＋
-    }
+    toggleIcon.textContent = games.classList.contains("open") ? "remove" : "add";
   });
 }
 
 function updateArrowIcon() {
   const arrows = document.querySelectorAll(".arrow");
-
   arrows.forEach((arrow) => {
     if (window.innerWidth <= 768) {
-      arrow.textContent = "chevron_right";   // SP ▶
+      arrow.textContent = "chevron_right";
     } else {
-      arrow.textContent = "expand_more";     // PC ▼
+      arrow.textContent = "expand_more";
     }
   });
 }
@@ -102,27 +51,12 @@ function updateArrowIcon() {
 updateArrowIcon();
 window.addEventListener("resize", updateArrowIcon);
 
-const siteHeader = document.querySelector('.site-header');
-const menuLinks = document.querySelectorAll('.menu a');
+const siteHeader = document.querySelector(".site-header");
+const menuLinks = document.querySelectorAll(".menu a");
 
 menuLinks.forEach((link) => {
-  link.addEventListener('click', () => {
-    nav.classList.remove('open');
-    siteHeader.classList.remove('menu-open');
-
-    icon.textContent = 'menu';
-
-    document.body.style.overflow = '';
+  link.addEventListener("click", () => {
+    if (nav) nav.classList.remove("open");
+    if (siteHeader) siteHeader.classList.remove("menu-open");
   });
 });
-
-
-
-/* ----------- ゲーム一覧_アコーディオン ----------- */
-
-  content.classList.toggle('open');
-
-  const isOpen = content.classList.contains('open');
-
-  icon.textContent = isOpen ? 'remove' : 'add';
-}
