@@ -1810,3 +1810,13 @@
       opacity: 0.85;
     }
   }
+
+.site-header,
+.site-header.scrolled {
+  z-index: 1000;
+  overflow: visible;
+}
+
+.submenu {
+  z-index: 1001;
+}
