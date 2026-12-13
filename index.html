@@ -9,10 +9,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display&family=Silkscreen:wght@400;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Silkscreen:wght@400;700&display=swap"
     rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
   <meta name="google-site-verification" content="FtFmfQqD6XFdmdTUHK4TB1ceC8Kmgt0rIZ85iHPOk1A" />
 </head>
 
@@ -20,60 +21,47 @@
   <div class="fixed-bg"></div>
 
   <!--------------- header --------------->
-
   <header class="site-header">
     <div class="header-inner">
-
       <div class="logo">
         <a href="index.html">
-          <img src="images/logo-white.png" alt="ONIKKO GAMES" class="logo-white">
-          <img src="images/logo-black.png" alt="ONIKKO GAMES" class="logo-black">
+          <img src="images/logo-white.png" alt="ONIKKO GAMES" class="logo-white" />
+          <img src="images/logo-black.png" alt="ONIKKO GAMES" class="logo-black" />
         </a>
       </div>
 
-      <button class="hamburger">
+      <button class="hamburger" type="button">
         <span class="material-icons hamburger-icon">menu</span>
       </button>
 
       <nav class="nav">
         <ul class="menu">
-
           <li class="menu-item games">
-
             <div class="menu-row">
               <a href="games.html" class="games-link">
                 GAMES
                 <span class="material-icons arrow">expand_more</span>
               </a>
-
-              <button class="accordion-toggle">
+              <button class="accordion-toggle" type="button">
                 <span class="material-icons toggle-icon">add</span>
               </button>
             </div>
-
-          <ul class="submenu" data-cms="games-submenu"></ul>
-
+            <ul class="submenu" data-cms="games-submenu"></ul>
           </li>
-
           <li><a href="index.html#news">NEWS</a></li>
           <li><a href="index.html#about">ABOUT</a></li>
           <li><a href="privacy-policy.html">PRIVACY POLICY</a></li>
           <li><a href="index.html#contact">CONTACT</a></li>
-
         </ul>
       </nav>
-
     </div>
   </header>
-
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-
 
   <div class="hero">
     <div class="hero-bg hero-bg--front is-active"></div>
     <div class="hero-bg hero-bg--back"></div>
     <div class="hero-content">
-      <img src="images/fv_dot.png" class="hero-image" alt="">
+      <img src="images/fv_dot.png" class="hero-image" alt="" />
       <p class="hero-tagline">
         Our goal is to create immersive worlds. We’re now releasing games with a unique atmosphere.
       </p>
@@ -81,12 +69,8 @@
       <p class="hero-subtitle">Original Pixel Adventure Studio</p>
     </div>
   </div>
-  </header>
-
-
 
   <main>
-
     <!--------------- GAMES --------------->
     <section id="games" class="section section-games">
       <div class="section-header section-header--games">
@@ -94,6 +78,7 @@
           <h2 class="section-title">GAMES</h2>
           <p class="section-subtitle">(ゲーム一覧)</p>
         </div>
+
         <div class="section-copy-wrapper">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
@@ -119,69 +104,17 @@
         </div>
       </div>
 
-      <div class="games-list">
-        <article class="game-card">
-          <a href="games.html">
-            <div class="game-thumb game-thumb--1">
-              <div class="game-thumb game-thumb--2">
-                <span class="thumb-icon material-symbols-outlined">
-                  arrow_forward
-                </span>
-              </div>
-            </div>
-
-            <div class="game-body">
-              <div class="game-meta">
-              </div>
-
-              <h3 class="game-title">1room 砂漠シェルターからの脱出</h3>
-              <p class="game-desc">
-                ーここは地球から何光年も離れたどこかの惑星ー
-                　　　　　　　　　<br>砂漠に覆われた大地をさまよっていた主人公はシェルターにたどり着き、砂嵐がおさまるまで小休憩。
-                　　　　　　　　　<br>そういえば、このシェルターからはどうやって出るのかしら・・・？
-              </p>
-              <span class="game-tag">#脱出ゲーム</span>
-            </div>
-          </a>
-        </article>
-        <!--
-        <article class="game-card">
-          <a href="#">
-            <div class="game-thumb game-thumb--2">
-              <div class="game-thumb game-thumb--2">
-                <span class="thumb-icon material-symbols-outlined">
-                  arrow_forward
-                </span>
-              </div>
-            </div>
-            <div class="game-body">
-              <div class="game-meta">
-              </div>
-              <h3 class="game-title">サンプル・メトロイドライクの遺構</h3>
-              <p class="game-desc">
-                広大な遺構を舞台に、ガジェットを集めて攻略ルートを切り開く、
-                メトロイドヴァニアタイプの探索ゲームです。
-              </p>
-              <span class="game-tag">#脱出ゲーム</span>
-            </div>
-          </a>
-        </article>
--->
-      </div>
+      <div class="games-list" data-cms="top-games"></div>
 
       <div class="games-more">
         <a href="games.html" class="button">
-          <span class="button-text">veiw more</span>
+          <span class="button-text">view more</span>
           <span class="button-icon material-symbols-outlined">arrow_forward</span>
         </a>
       </div>
-
     </section>
 
-
-
     <!--------------- text_animation --------------->
-
     <div class="loop-wrap">
       <ul class="loop-area">
         <li class="content">ONIKKO GAMES</li>
@@ -197,104 +130,46 @@
       </ul>
     </div>
 
-
-
     <!--------------- NEWS --------------->
-
     <section id="news" class="section section-news">
       <div class="section-header">
         <h2 class="section-title">NEWS</h2>
         <p class="section-subtitle">(お知らせ)</p>
       </div>
 
-      <ul class="news-list">
-        <li class="news-item">
-          <a href="#">
-            <span class="news-date">2026.05.17</span>
+      <ul class="news-list" data-cms="news-list"></ul>
 
-            <div class="news-body">
-              <span class="news-title">
-                ☑️バグ修正報告
-              </span>
-
-              <p class="news-text">
-                先ほど審査が完了し、修正ver3.3.9をストアでリリースいたしました。
-              </p>
-            </div>
-          </a>
-        </li>
-
-        <li class="news-item">
-          <a href="#">
-            <span class="news-date">2025.05.16</span>
-
-            <div class="news-body">
-              <span class="news-title">
-                ‼️ バグ報告（iOS版かつiPadAir)
-              </span>
-
-              <p class="news-text">
-                クリア直前の演出でのテキスト表示が終わらないためにクリアまで辿り着かない現象を発見いたしました。こちら進行不能のバグとなっております。ストアでの審査が必要なため反映まで最大で3日ほどかかる見込みです。
-              </p>
-            </div>
-          </a>
-        </li>
-
-        <li class="news-item">
-          <a href="#">
-            <span class="news-date">2025.05.15</span>
-
-            <div class="news-body">
-              <span class="news-title">
-                📣 リリースのお知らせ！
-              </span>
-
-              <p class="news-text">
-                ドット絵で描く、少し寂しくて不思議なSFの世界。
-                『脱出ゲーム~1room~砂漠シェルターからの脱出』が半年のリメイク期間を経てiOS版リリースされました🤖砂漠のシェルターに迷い込んだ主人公…ここから無事に脱出できる？
-              </p>
-            </div>
-          </a>
-        </li>
-
-        <div class="section-copy-en-wrap">
-          <p class="section-copy-en">
-            This section contains the latest information<br />
-            about Onikko Games.<br />
-          </p>
-
-          <div class="section-divider">
-            <svg width="63" height="16" viewBox="0 0 63 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M6.5 0L5.71884 4.70386C5.52333 5.88115 4.6486 6.8306 3.49124 7.12174L4.76837e-07 8L3.49125 8.87826C4.6486 9.1694 5.52333 10.1188 5.71884 11.2961L6.5 16L7.28116 11.2961C7.47667 10.1188 8.3514 9.1694 9.50876 8.87826L13 8L9.50875 7.12174C8.3514 6.8306 7.47667 5.88115 7.28116 4.70386L6.5 0Z"
-                fill="#0D0E14" />
-              <path
-                d="M31.5 0L30.7188 4.70386C30.5233 5.88115 29.6486 6.8306 28.4912 7.12174L25 8L28.4912 8.87826C29.6486 9.1694 30.5233 10.1188 30.7188 11.2961L31.5 16L32.2812 11.2961C32.4767 10.1188 33.3514 9.1694 34.5088 8.87826L38 8L34.5088 7.12174C33.3514 6.8306 32.4767 5.88115 32.2812 4.70386L31.5 0Z"
-                fill="#0D0E14" />
-              <path
-                d="M56.5 0L55.7188 4.70386C55.5233 5.88115 54.6486 6.8306 53.4912 7.12174L50 8L53.4912 8.87826C54.6486 9.1694 55.5233 10.1188 55.7188 11.2961L56.5 16L57.2812 11.2961C57.4767 10.1188 58.3514 9.1694 59.5088 8.87826L63 8L59.5088 7.12174C58.3514 6.8306 57.4767 5.88115 57.2812 4.70386L56.5 0Z"
-                fill="#0D0E14" />
-            </svg>
-            <div class="line"></div>
-          </div>
+      <div class="section-copy-en-wrap">
+        <p class="section-copy-en">
+          This section contains the latest information<br />
+          about Onikko Games.<br />
+        </p>
+        <div class="section-divider">
+          <svg width="63" height="16" viewBox="0 0 63 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M6.5 0L5.71884 4.70386C5.52333 5.88115 4.6486 6.8306 3.49124 7.12174L4.76837e-07 8L3.49125 8.87826C4.6486 9.1694 5.52333 10.1188 5.71884 11.2961L6.5 16L7.28116 11.2961C7.47667 10.1188 8.3514 9.1694 9.50876 8.87826L13 8L9.50875 7.12174C8.3514 6.8306 7.47667 5.88115 7.28116 4.70386L6.5 0Z"
+              fill="#0D0E14" />
+            <path
+              d="M31.5 0L30.7188 4.70386C30.5233 5.88115 29.6486 6.8306 28.4912 7.12174L25 8L28.4912 8.87826C29.6486 9.1694 30.5233 10.1188 30.7188 11.2961L31.5 16L32.2812 11.2961C32.4767 10.1188 33.3514 9.1694 34.5088 8.87826L38 8L34.5088 7.12174C33.3514 6.8306 32.4767 5.88115 32.2812 4.70386L31.5 0Z"
+              fill="#0D0E14" />
+            <path
+              d="M56.5 0L55.7188 4.70386C55.5233 5.88115 54.6486 6.8306 53.4912 7.12174L50 8L53.4912 8.87826C54.6486 9.1694 55.5233 10.1188 55.7188 11.2961L56.5 16L57.2812 11.2961C57.4767 10.1188 58.3514 9.1694 59.5088 8.87826L63 8L59.5088 7.12174C58.3514 6.8306 57.4767 5.88115 57.2812 4.70386L56.5 0Z"
+              fill="#0D0E14" />
+          </svg>
+          <div class="line"></div>
         </div>
-    </section>
-
-
-
-    <!--------------- hole --------------->
-
-    <section class="image-hole-section">
-      <div class="image-layer">
-        <img src="images/dot_hole_left.png" class="hole-image-left" alt="">
-        <img src="images/dot_hole_right.png" class="hole-image-right" alt="">
       </div>
     </section>
 
-
+    <!--------------- hole --------------->
+    <section class="image-hole-section">
+      <div class="image-layer">
+        <img src="images/dot_hole_left.png" class="hole-image-left" alt="" />
+        <img src="images/dot_hole_right.png" class="hole-image-right" alt="" />
+      </div>
+    </section>
 
     <!------------ ABOUT ------------>
-
     <section id="about" class="section section-about">
       <div class="section-header">
         <h2 class="section-title">ABOUT</h2>
@@ -305,98 +180,80 @@
         <div class="avatar-circle">
           <img src="images/profile.png" alt="Avatar" />
         </div>
-
         <div class="about-text">
           <h3 class="about-name">Onikko Games</h3>
           <p class="about-desc">
             世界観と雰囲気を大事にするゲームクリエーター。
             個人でゲーム開発を行っています。
           </p>
-
           <div class="button-group">
             <a href="https://play.google.com/store/apps/dev?id=9211715500099647296" class="store-link" target="_blank"
               rel="noopener noreferrer">
-              <img src="images/GetItOnGooglePlay_Badge_Web_color_Japanese.png" alt="Google Playで見る">
+              <img src="images/GetItOnGooglePlay_Badge_Web_color_Japanese.png" alt="Google Playで見る" />
             </a>
           </div>
-
         </div>
       </div>
     </section>
 
-
-
     <!------------- CONTACT ------------->
-
     <section id="contact" class="section section-contact">
       <div class="contact-inner">
         <h2 class="contact-title">CONTACT</h2>
-
         <p class="contact-text">
           お仕事のご依頼・ご相談、また外部パートナーとしての
           お誘いなどにつきましては、<br />
           下記のContactボタンまたはメールアドレス宛にお問い合わせください。
         </p>
-
         <p class="contact-email">
           <a href="mailto:onikkogames@gmail.com">
             <span class="mail-icon material-symbols-outlined">mail</span>
             <span class="mail-text">onikkogames@gmail.com</span>
           </a>
         </p>
-
         <a href="https://forms.gle/Pgtd6oPyjeSQLKBq8" class="button" target="_blank" rel="noopener noreferrer">
           <span class="button-text">contact</span>
           <span class="button-icon material-symbols-outlined">arrow_forward</span>
         </a>
       </div>
-
-      <img src="images/dot_hole_left.png" class="contact-img-left" alt="">
-      <img src="images/dot_hole_right.png" class="contact-img-right" alt="">
-
+      <img src="images/dot_hole_left.png" class="contact-img-left" alt="" />
+      <img src="images/dot_hole_right.png" class="contact-img-right" alt="" />
     </section>
   </main>
 
-
-
   <!--------------- FOOTER --------------->
-
   <footer class="site-footer">
     <div class="footer-inner">
-
       <div class="footer-top">
         <div class="footer-logo">
           <a href="index.html">Onikko Games</a>
         </div>
-
         <div class="footer-nav">
           <a href="#games">GAMES</a>
           <a href="#about">ABOUT</a>
           <a href="#news">NEWS</a>
-          <a href="#privacy">PRIVACY POLICY</a>
+          <a href="privacy-policy.html">PRIVACY POLICY</a>
           <a href="#contact">CONTACT</a>
         </div>
       </div>
 
       <div class="footer-links">
         <a href="https://x.com/OnikkoGames" target="_blank" rel="noopener noreferrer" class="x-button-mini">
-          <img src="images/x-logo-white.png" alt="X">
+          <img src="images/x-logo-white.png" alt="X" />
         </a>
         <a href="https://note.com/onikko_games" target="_blank" rel="noopener noreferrer" class="note-button-mini">
-          <img src="images/note_icon_white.png" alt="note">
+          <img src="images/note_icon_white.png" alt="note" />
         </a>
-        <a href="https://onizu.booth.pm/" class="contact-link-white">
+        <a href="https://onizu.booth.pm/" target="_blank" rel="noopener noreferrer" class="contact-link-white">
           <span class="button-text">BOOTH</span>
           <span class="button-icon material-symbols-outlined">arrow_outward</span>
         </a>
       </div>
-
     </div>
   </footer>
 
-<script src="js/cms-render.js" defer></script>
-<script src="script.js" defer></script>
-
+  <script src="js/cms-render.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 
 </html>
