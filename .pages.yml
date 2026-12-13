@@ -1,0 +1,111 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: games
+    label: ゲーム一覧
+    type: file
+    path: data/games.json
+    fields:
+      - name: items
+        label: ゲーム
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID（半角英数字・ハイフン）
+            type: string
+            required: true
+            description: "ページ内リンクに使われます（例: 1room-desert）"
+          - name: published
+            label: 公開する
+            type: boolean
+            default: true
+          - name: title
+            label: タイトル（日本語）
+            type: string
+            required: true
+          - name: titleEn
+            label: タイトル（英語 / プライバシーポリシー用）
+            type: string
+          - name: subtitleHero
+            label: TOPヒーロー用サブタイトル
+            type: string
+            description: "例: ( 1room 砂漠シェルターからの脱出 )"
+          - name: description
+            label: 紹介文
+            type: text
+            required: true
+          - name: tag
+            label: タグ
+            type: string
+            default: "#脱出ゲーム"
+          - name: thumbnail
+            label: サムネイル画像
+            type: image
+          - name: heroImage
+            label: ヒーロー背景画像（空ならサムネイルを使用）
+            type: image
+          - name: price
+            label: 価格
+            type: string
+            default: "無料"
+          - name: genre
+            label: ジャンル
+            type: string
+            default: "脱出ゲーム"
+          - name: playTime
+            label: プレイ時間
+            type: string
+            description: "例: 1周 1時間"
+          - name: releaseDate
+            label: 配信日
+            type: string
+            description: "例: 2026年5月15日"
+          - name: credits
+            label: クレジット（1行ごとに段落になります）
+            type: text
+          - name: detailUrl
+            label: 詳細ページURL（任意）
+            type: string
+          - name: googlePlayUrl
+            label: Google Play URL（任意）
+            type: string
+          - name: appStoreUrl
+            label: App Store URL（任意）
+            type: string
+          - name: usesAdMob
+            label: AdMobプライバシーポリシーを自動生成する
+            type: boolean
+            default: true
+
+  - name: news
+    label: お知らせ (NEWS)
+    type: file
+    path: data/news.json
+    fields:
+      - name: items
+        label: お知らせ一覧
+        type: object
+        list: true
+        fields:
+          - name: published
+            label: 公開する
+            type: boolean
+            default: true
+          - name: date
+            label: 日付
+            type: date
+            required: true
+          - name: title
+            label: タイトル
+            type: string
+            required: true
+          - name: text
+            label: 本文
+            type: text
+            required: true
+          - name: url
+            label: リンク先URL（任意）
+            type: string
