@@ -9,253 +9,120 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display&family=Silkscreen:wght@400;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Silkscreen:wght@400;700&display=swap"
     rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body class="page-games">
-
   <!--------------- header --------------->
-
   <header class="site-header">
     <div class="header-inner">
-
       <div class="logo">
         <a href="index.html">
-          <img src="images/logo-white.png" alt="ONIKKO GAMES" class="logo-white">
-          <img src="images/logo-black.png" alt="ONIKKO GAMES" class="logo-black">
+          <img src="images/logo-white.png" alt="ONIKKO GAMES" class="logo-white" />
+          <img src="images/logo-black.png" alt="ONIKKO GAMES" class="logo-black" />
         </a>
       </div>
 
-      <button class="hamburger">
+      <button class="hamburger" type="button">
         <span class="material-icons hamburger-icon">menu</span>
       </button>
 
       <nav class="nav">
         <ul class="menu">
-
           <li class="menu-item games">
-
             <div class="menu-row">
               <a href="games.html" class="games-link">
                 GAMES
                 <span class="material-icons arrow">expand_more</span>
               </a>
-
-              <button class="accordion-toggle">
+              <button class="accordion-toggle" type="button">
                 <span class="material-icons toggle-icon">add</span>
               </button>
             </div>
-
-           <ul class="submenu" data-cms="games-submenu"></ul>
-
+            <ul class="submenu" data-cms="games-submenu"></ul>
           </li>
-
           <li><a href="index.html#news">NEWS</a></li>
           <li><a href="index.html#about">ABOUT</a></li>
           <li><a href="privacy-policy.html">PRIVACY POLICY</a></li>
           <li><a href="#contact">CONTACT</a></li>
-
         </ul>
       </nav>
     </div>
   </header>
 
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-
-
   <main>
-
     <!------------- GAME-CONTENT ------------->
     <section id="games" class="section section-games">
-
       <div class="section-header">
         <h2 class="section-title">GAMES</h2>
         <p class="section-subtitle">(ゲーム一覧)</p>
       </div>
 
-
-      <div class="gl-card" id="game-1room-desert">
-        <div class="gl-thumb">
-          <img src="images/Image_1room.jpg" alt="">
-        </div>
-
-        <div class="gl-content">
-          <h3 class="gl-title">
-            <a href="game-detail.html" class="gl-title-link">
-              <span class="gl-arrow material-symbols-outlined">
-                arrow_forward_ios
-              </span>
-              1room 砂漠シェルターからの脱出
-            </a>
-            </h3>
-
-            <p class="gl-desc">
-              ーここは地球から何光年も離れたどこかの惑星ー
-　　　　　　　　<br>砂漠に覆われた大地をさまよっていた主人公はシェルターにたどり着き、砂嵐がおさまるまで小休憩。
-　　　　　　　　<br>そういえば、このシェルターからはどうやって出るのかしら・・・？
-            </p>
-
-            <div class="gl-meta">
-              <p>価格：無料</p>
-              <p>ジャンル：脱出ゲーム</p>
-              <p>プレイ時間：1周 1時間</p>
-              <p>配信日：2026年5月15日</p>
-            </div>
-
-            <div class="accordion">
-              <button class="accordion-header" onclick="toggleAccordion(this)">
-                <span>クレジット</span>
-                <span class="material-icons" id="icon">add</span>
-              </button>
-              <div class="accordion-content" id="content">
-                <p>SE/BGM：蒲鉾さちこ「道中を住く」 shimtone「不思議な洞窟」Heitaro Ashibe「An Oasis Settlement」</p>
-    　　　　　　　<p>稿屋 隆</p>
-    　　　　　　　<p>Taira Komori</p>
-   　　　　　　　 <p>効果音ラボ / 無料効果音で遊ぼう / 音人 / OtoLogic / 効果音工房</p>
-   　　　　　　　 <p>GAME / GRAPHIC：OnikkoGames</p>              
-              </div>
-            </div>
-
-            <div class="linksGroup">
-            <div class="gl-links">
-              <a href="https://play.google.com/store/apps/details?id=com.OnikkoGames.EscapeGame1room1" class="store-link" target="_blank"
-                rel="noopener noreferrer">
-                <img src="images/GetItOnGooglePlay_Badge_Web_color_Japanese.png" alt="Google Playで見る">
-              </a>
-            </div>
-            <div class="gl-links">
-              <a href="https://apps.apple.com/jp/app/%E8%84%B1%E5%87%BA%E3%82%B2%E3%83%BC%E3%83%A0-1room-%E7%A0%82%E6%BC%A0%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%BF%E3%83%BC%E3%81%8B%E3%82%89%E3%81%AE%E8%84%B1%E5%87%BA/id6766845174" class="store-link" target="_blank"
-                rel="noopener noreferrer">
-                <img src="images/Download_on_the_App_Store_Badge_JP_RGB_wht_100317.svg" alt="App Storeで見る">
-              </a>
-            </div>
-            </div>
-        </div>
-      </div>
-<!-- 
-       <div class="gl-card">
-        <div class="gl-thumb">
-          <img src="images/Image_1room.jpg" alt="">
-        </div>
-
-        <div class="gl-content">
-          <h3 class="gl-title">
-            <a href="game-detail.html" class="gl-title-link">
-              <span class="gl-arrow material-symbols-outlined">
-                arrow_forward_ios
-              </span>
-              1room 箱舟ハイツからの脱出
-            </a>
-            </h3>
-
-            <p class="gl-desc">
-              喋るロボと犬のコンビが廃工場からの脱出を目指す、
-              パズル要素強めの横スクロールアクション。
-            </p>
-
-            <div class="gl-meta">
-              <p>価格：無料</p>
-              <p>ジャンル：脱出ゲーム</p>
-              <p>プレイ時間：1周 1時間</p>
-              <p>配信日：2025年5月5日</p>
-            </div>
-
-            <div class="accordion">
-              <button class="accordion-header" onclick="toggleAccordion(this)">
-                <span>クレジット</span>
-                <span class="material-icons" id="icon">add</span>
-              </button>
-              <div class="accordion-content" id="content">
-                <p>クレジット：A</p>
-                <p>クレジット：B</p>
-              </div>
-            </div>
-
-            <div class="gl-links">
-              <a href="https://play.google.com/store/apps/dev?id=9211715500099647296" class="store-link" target="_blank"
-                rel="noopener noreferrer">
-                <img src="images/GetItOnGooglePlay_Badge_Web_color_Japanese.png" alt="Google Playで見る">
-              </a>
-            </div>
-        </div>
-      </div>
--->
+      <div data-cms="games-page-list"></div>
     </section>
 
-
-
     <!------------- CONTACT ------------->
-
     <section id="contact" class="section section-contact">
       <div class="contact-inner">
         <h2 class="contact-title">CONTACT</h2>
-
         <p class="contact-text">
           お仕事のご依頼・ご相談、また外部パートナーとしての
           お誘いなどにつきましては、<br />
           下記のContactボタンまたはメールアドレス宛にお問い合わせください。
         </p>
-
         <p class="contact-email">
           <a href="mailto:onikkogames@gmail.com">
             <span class="mail-icon material-symbols-outlined">mail</span>
             <span class="mail-text">onikkogames@gmail.com</span>
           </a>
         </p>
-
         <a href="https://forms.gle/Pgtd6oPyjeSQLKBq8" class="button" target="_blank" rel="noopener noreferrer">
           <span class="button-text">contact</span>
           <span class="button-icon material-symbols-outlined">arrow_forward</span>
         </a>
       </div>
-
-      <img src="images/dot_hole_left.png" class="contact-img-left" alt="">
-      <img src="images/dot_hole_right.png" class="contact-img-right" alt="">
-
+      <img src="images/dot_hole_left.png" class="contact-img-left" alt="" />
+      <img src="images/dot_hole_right.png" class="contact-img-right" alt="" />
     </section>
   </main>
 
-
   <!--------------- FOOTER --------------->
-
   <footer class="site-footer">
     <div class="footer-inner">
-
       <div class="footer-top">
         <div class="footer-logo">
           <a href="index.html">Onikko Games</a>
         </div>
-
         <div class="footer-nav">
           <a href="#games">GAMES</a>
-          <a href="#about">ABOUT</a>
-          <a href="#news">NEWS</a>
-          <a href="#privacy">PRIVACY POLICY</a>
+          <a href="index.html#about">ABOUT</a>
+          <a href="index.html#news">NEWS</a>
+          <a href="privacy-policy.html">PRIVACY POLICY</a>
           <a href="#contact">CONTACT</a>
         </div>
       </div>
 
       <div class="footer-links">
         <a href="https://x.com/OnikkoGames" target="_blank" rel="noopener noreferrer" class="x-button-mini">
-          <img src="images/x-logo-white.png" alt="X">
+          <img src="images/x-logo-white.png" alt="X" />
         </a>
         <a href="https://note.com/onikko_games" target="_blank" rel="noopener noreferrer" class="note-button-mini">
-          <img src="images/note_icon_white.png" alt="note">
+          <img src="images/note_icon_white.png" alt="note" />
         </a>
-        <a href="https://onizu.booth.pm/" class="contact-link-white">
+        <a href="https://onizu.booth.pm/" target="_blank" rel="noopener noreferrer" class="contact-link-white">
           <span class="button-text">BOOTH</span>
           <span class="button-icon material-symbols-outlined">arrow_outward</span>
         </a>
       </div>
-
     </div>
   </footer>
-  
-<script src="js/cms-render.js" defer></script>
-<script src="script.js" defer></script>
+
+  <script src="js/cms-render.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 
 </html>
