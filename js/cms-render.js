@@ -70,8 +70,21 @@
 
     if (!slides.length) return;
 
+    // image-hole-section 用の固定背景と表示切り替え
     const fixedBg = document.querySelector(".fixed-bg");
-    if (fixedBg) {
+    const holeSection = document.querySelector(".image-hole-section");
+    if (fixedBg && holeSection && "IntersectionObserver" in window) {
+      fixedBg.style.backgroundImage = `url("${slides[0].image}")`;
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            fixedBg.style.opacity = entry.isIntersecting ? "1" : "0";
+          });
+        },
+        { threshold: 0 }
+      );
+      observer.observe(holeSection);
+    } else if (fixedBg) {
       fixedBg.style.backgroundImage = `url("${slides[0].image}")`;
     }
 
@@ -103,7 +116,6 @@
       isFrontActive = !isFrontActive;
     }, 4000);
   }
-
   /* ---------- 3. TOP ゲームカード一覧 ---------- */
   function renderTopGames(games) {
     const container = document.querySelector('[data-cms="top-games"]');
