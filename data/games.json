@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "1room-desert",
+      "published": true,
+      "title": "1room 砂漠シェルターからの脱出",
+      "titleEn": "1room Escape: Desert Shelter",
+      "subtitleHero": "( 1room 砂漠シェルターからの脱出 )",
+      "description": "ーここは地球から何光年も離れたどこかの惑星ー\n砂漠に覆われた大地をさまよっていた主人公はシェルターにたどり着き、砂嵐がおさまるまで小休憩。\nそういえば、このシェルターからはどうやって出るのかしら・・・？",
+      "tag": "#脱出ゲーム",
+      "thumbnail": "images/Image_1room.jpg",
+      "heroImage": "images/Image_1room.jpg",
+      "price": "無料",
+      "genre": "脱出ゲーム",
+      "playTime": "1周 1時間",
+      "releaseDate": "2026年5月15日",
+      "credits": "SE/BGM：蒲鉾さちこ「道中を住く」 shimtone「不思議な洞窟」Heitaro Ashibe「An Oasis Settlement」\n稿屋 隆\nTaira Komori\n効果音ラボ / 無料効果音で遊ぼう / 音人 / OtoLogic / 効果音工房\nGAME / GRAPHIC：OnikkoGames",
+      "detailUrl": "game-detail.html",
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.OnikkoGames.EscapeGame1room1",
+      "appStoreUrl": "https://apps.apple.com/jp/app/%E8%84%B1%E5%87%BA%E3%82%B2%E3%83%BC%E3%83%A0-1room-%E7%A0%82%E6%BC%A0%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%BF%E3%83%BC%E3%81%8B%E3%82%89%E3%81%AE%E8%84%B1%E5%87%BA/id6766845174",
+      "usesAdMob": true
+    },
+    {
+      "id": "1room-hakobune",
+      "published": false,
+      "title": "1room 箱舟ハイツからの脱出",
+      "titleEn": "1room Escape: Sunken Apt",
+      "subtitleHero": "( 1room 箱舟ハイツからの脱出 )",
+      "description": "準備中",
+      "tag": "#脱出ゲーム",
+      "thumbnail": "images/hero-2.jpg",
+      "heroImage": "images/hero-2.jpg",
+      "price": "無料",
+      "genre": "脱出ゲーム",
+      "playTime": "1周 1時間",
+      "releaseDate": "未定",
+      "credits": "GAME / GRAPHIC：OnikkoGames",
+      "detailUrl": "",
+      "googlePlayUrl": "",
+      "appStoreUrl": "",
+      "usesAdMob": true
+    }
+  ]
+}
